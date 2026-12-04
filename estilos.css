@@ -48,7 +48,7 @@ nav a:hover {
 
 main {
     flex: 1;
-    background-image: url("concesionario.jpg");
+    background-image: url("img/concesionario.jpg");
     background-size: cover;
     background-position: center;
     display: flex;
